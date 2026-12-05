@@ -16,7 +16,7 @@ so invoices, payments and stock stay in sync and every riyal can be traced back 
 <p align="center">
   <img src="assets/integration-demo.gif" width="800" alt="Store ↔ Payment ↔ Accounting — how the integration works">
 </p>
-<p align="center"><a href="assets/integration-demo.mp4">▶ Watch the HD video (35 s)</a></p>
+<p align="center"><a href="assets/integration-demo.mp4?raw=true">⬇ Download the HD video (MP4, 35 s)</a></p>
 
 ---
 
